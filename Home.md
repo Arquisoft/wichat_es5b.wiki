@@ -8,7 +8,7 @@ Celia Bobo Rodriguez Noriega - uo222898@uniovi.es
 Javier Monte Guillem - uo283951@uniovi.es
 Pelayo Palacios Suarez - uo274408@uniovi.es
 
-Lo que vayamos a hacer para la siguiente sesión:
+Tareas a realizar para la siguiente sesión:
 
 Alberto -> React, Node, ...
 Celia y Marcos -> Wikidata
