@@ -13,10 +13,15 @@
 ## Hemos completado los siguientes puntos de la documentación:
 3, 5, 7, 8, 10, 12
 
+## Decisiones tomadas
+1. El tiempo por pregunta será de 60 segundos
+2. El usuario tendrá 3 pistas y cada pista estará en un botón
+3. El tema inicialmente será de películas y cine
+
 ## Acordado
-| Tarea | Personas |
-| ------------- | ------------- |
-| LLM | Alberto y Pablo
-| Frontend y arreglos documentación | Javier y Pelayo
-| Wikidata | Celia y Marcos
+| Tarea | Desarrollo | Revisores|
+| ------------- | ------------- | ------------- |
+| LLM | Alberto y Pablo | Celia y Marcos
+| Frontend y arreglos documentación | Javier y Pelayo | Alberto y Pablo
+| Wikidata | Celia y Marcos | Javier y Pelayo
 
