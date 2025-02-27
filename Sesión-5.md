@@ -17,7 +17,7 @@
 * Correcciones del punto 1 de la documentación
 
 ## Tareas asignadas:
-* Pelayo y Javier - Implementar una versión funcional del prototipo de la interfaz y la lógica del juego
+* Pelayo y Javier - Implementar una versión funcional del prototipo de la interfaz
 * Alberto y Pablo - Tests del LLM
 * Marcos - Lógica del juego
 * Celia - Implementación del acceso a Wikidata
