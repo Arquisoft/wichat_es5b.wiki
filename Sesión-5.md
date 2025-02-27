@@ -13,7 +13,8 @@
 ## Tareas realizadas:
 * Modelo de dominio de la aplicación
 * Funcionalidad de las pistas con el LLM
-* Prototipo de pantalla de la página principal
+* Prototipo de pantalla de la página principal - 
+[WiChat.pdf](https://github.com/user-attachments/files/19006591/WiChat.pdf)
 * Correcciones del punto 1 de la documentación
 
 ## Tareas asignadas:
