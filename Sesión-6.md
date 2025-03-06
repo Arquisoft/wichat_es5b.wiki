@@ -15,7 +15,9 @@
 * Botones LLM y tests
 * Interfaz funcional con REACT
 * Interacción con la API SPARQL de Wikidata
-* Modificaciones en el prototipo 
+* Modificaciones en el prototipo - 
+[WiChat-Prototipo V2.pdf](https://github.com/user-attachments/files/19105763/WiChat-Prototipo.V2.pdf)
+
 
 ## Tareas para la siguiente reunión:
 * Comunicar las partes del proyecto
