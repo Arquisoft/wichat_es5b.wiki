@@ -16,4 +16,8 @@
 * Interfaz funcional con REACT
 * Interacción con la API SPARQL de Wikidata
 
-## Tareas asignadas:
+## Tareas para la siguiente reunión:
+* Comunicar las partes del proyecto
+** Generación de preguntas en función de datos de Wikidata
+** Mostrar preguntas y respuestas generadas en la interfaz
+* Intentar desplegar el prototipo
