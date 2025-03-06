@@ -15,6 +15,7 @@
 * Botones LLM y tests
 * Interfaz funcional con REACT
 * Interacción con la API SPARQL de Wikidata
+* Modificaciones en el prototipo 
 
 ## Tareas para la siguiente reunión:
 * Comunicar las partes del proyecto
