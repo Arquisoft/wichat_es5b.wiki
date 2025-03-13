@@ -1,4 +1,4 @@
-# Fecha 06/03/2025
+# Fecha 13/03/2025
 
 ## Participantes:  
 | Nombre | Correo |
@@ -11,16 +11,18 @@
 | Pelayo Palacios Suarez | uo274408@uniovi.es |
 
 ## Tareas realizadas:
-* Lógica básica del juego
-* Botones LLM y tests
-* Interfaz funcional con REACT
-* Interacción con la API SPARQL de Wikidata
-* Modificaciones en el prototipo - 
-[WiChat-Prototipo V2.pdf](https://github.com/user-attachments/files/19105763/WiChat-Prototipo.V2.pdf)
-
-
-## Tareas para la siguiente reunión:
+* Cambios en la documentación
 * Comunicar las partes del proyecto
 * Generación de preguntas en función de datos de Wikidata
 * Mostrar preguntas y respuestas generadas en la interfaz
-* Intentar desplegar el prototipo
+
+
+
+## Tareas para la siguiente reunión:
+* Arreglar problema del temporizador
+* Añadir tests
+* Cambiar nombres de los elementos en la documentación
+* Desplegar la aplicación
+* Arreglar obtención de preguntas de Wikidata
+* Avanzar interfaz de usuario
+* Crear base de datos para las preguntas
