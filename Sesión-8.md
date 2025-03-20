@@ -25,3 +25,4 @@
 * Crear base de datos para las preguntas
 * Hacer nuevos tipos de preguntas
 * Crear y documentar la api
+* Test de aceptación
