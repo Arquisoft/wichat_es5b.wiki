@@ -11,18 +11,19 @@
 | Pelayo Palacios Suarez | uo274408@uniovi.es |
 
 ## Tareas realizadas:
-* Arreglado el problema del temporizador
-* Desplegado en local con docker
-* Cambiar nombres de los elementos en la documentación
-* BBDD del historial creada y el front para ver el historial
+* Arreglado el problema del temporizador -> Celia
+* Desplegado en local con docker -> Pelayo
+* Cambiar nombres de los elementos en la documentación -> Javier
+* BBDD del historial creada y el front para ver el historial -> Javier y Alberto
 
 
 ## Tareas para la siguiente reunión:
 * Añadir tests
-* Desplegar la aplicación en Azure
-* Juntar el Front-end con el Back-end del historial de usuario
-* Arreglar obtención de preguntas de Wikidata
+* Desplegar la aplicación en Azure -> Pelayo
+* Juntar el Front-end con el Back-end del historial de usuario -> Alberto y Javier
+* Arreglar obtención de preguntas de Wikidata -> Celia
 * Crear base de datos para las preguntas
-* Hacer nuevos tipos de preguntas
-* Crear y documentar la api
-* Test de aceptación
+* Hacer nuevos tipos de preguntas -> Celia y Marcos
+* Crear y documentar la api -> Alberto
+* Test de aceptación -> Javier
+* Chatbot -> Pablo
