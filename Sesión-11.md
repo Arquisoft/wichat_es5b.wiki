@@ -18,6 +18,7 @@
 * Dar puntuación al juego -> Celia
 * Mejorar el ranking e historial -> Backend Javi y Front Alberto
 * Tras seleccionar una respuesta, se deben deshabilitar el resto de botones -> Pelayo
+* Internacionalización funcionando -> Javi
 
 ### En proceso / Falta revisar pull request
 * Internacionalización -> Javier
@@ -36,3 +37,5 @@
 * Test de carga -> Alberto
 * Nuevos tipos de juego -> Celia
 
+## Comentarios:
+* A la hora de implementar la internacionalización en nuestra aplicación, tuvimos bastantes problemas al intentar utilizar la librería i18n, por que decidimos implementar la internacionalización sin utilizar librerias
