@@ -39,3 +39,14 @@
 
 ## Comentarios:
 * A la hora de implementar la internacionalización en nuestra aplicación, tuvimos bastantes problemas al intentar utilizar la librería i18n, por que decidimos implementar la internacionalización sin utilizar librerias
+
+## Revisores
+
+|Desarrollo|Revisión|
+| ------------- | ------------- |
+| Alberto | Pablo y Marcos |
+| Pablo | Marcos y Celia |
+| Marcos | Celia y Javier |
+| Celia | Javier y Pelayo |
+| Javier | Pelayo y Alberto |
+| Pelayo | Alberto y Pablo |
