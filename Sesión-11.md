@@ -3,22 +3,22 @@
 ## Participantes:  
 | Nombre | Correo |
 | ------------- | ------------- |
-| Alberto Martinez Olivar | uo282069@uniovi.es |
-| Pablo Jose Perez Diez | uo282440@uniovi.es |
-| Marcos Gonzalez Garcia | uo282587@uniovi.es |
-| Celia Bobo Rodriguez-Noriega | uo222898@uniovi.es |
+| Alberto Martínez Olivar | uo282069@uniovi.es |
+| Pablo Jose Pérez Diez | uo282440@uniovi.es |
+| Marcos González García | uo282587@uniovi.es |
+| Celia Bobo Rodríguez-Noriega | uo222898@uniovi.es |
 | Javier Monte Guillem | uo283951@uniovi.es |
 | Pelayo Palacios Suarez | uo274408@uniovi.es |
 
 ## Tareas realizadas:
 ### Implementadas
 * Funcionalidad: el usuario puede ver la información de su cuenta y modificarla -> Pelayo
-* Modificar en el nav el "Identificate" una vez que entras -> Pelayo
+* Modificar en el nav el "Identifícate" una vez que entras -> Pelayo
 * Arreglar pantalla de carga -> Alberto
 * Dar puntuación al juego -> Celia
-* Mejorar el ranking e historial -> Backend Javi y Front Alberto
+* Mejorar el ranking e historial -> Backend Javier y Front Alberto
 * Tras seleccionar una respuesta, se deben deshabilitar el resto de botones -> Pelayo
-* Internacionalización funcionando -> Javi
+* Internacionalización funcionando -> Javier
 
 ### En proceso / Falta revisar pull request
 * Internacionalización -> Javier
@@ -28,21 +28,21 @@
 * Añadir dificultad -> Marcos
 
 ## Tareas para la siguiente reunión:
-* Terminar internacionalización e internacionalizar consultas al LLM -> Javi
+* Terminar internacionalización e internacionalizar consultas al LLM -> Javier
 * Cambios en la apariencia de la aplicación -> Alberto
 * Aumentar coverage y disminuir duplicación -> Marcos
 * Cuando se recarga la pagina que no haya que volver a logearse -> Pablo
 * Mejorar tiempos de carga de la partida -> Marcos
-* Solucionar problemas de los test e2e en desliegue -> Pelayo
+* Solucionar problemas de los test e2e en despliegue -> Pelayo
 * Test de carga -> Alberto
 * Nuevos tipos de juego -> Celia
 
 ## Comentarios:
-* A la hora de implementar la internacionalización en nuestra aplicación, tuvimos bastantes problemas al intentar utilizar la librería i18n, por que decidimos implementar la internacionalización sin utilizar librerias
+* A la hora de implementar la internacionalización en nuestra aplicación, tuvimos bastantes problemas al intentar utilizar la librería i18n, por lo que decidimos implementar la internacionalización sin utilizar librerías
 
 ## Revisores
 
-|Desarrollo|Revisión|
+| Desarrollo | Revisión |
 | ------------- | ------------- |
 | Alberto | Pablo y Marcos |
 | Pablo | Marcos y Celia |
