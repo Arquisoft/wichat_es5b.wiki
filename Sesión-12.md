@@ -5,7 +5,6 @@
 | ------------- | ------------- |
 | Alberto Martínez Olivar | uo282069@uniovi.es |
 | Pablo Jose Pérez Diez | uo282440@uniovi.es |
-| Marcos González García | uo282587@uniovi.es |
 | Celia Bobo Rodríguez-Noriega | uo222898@uniovi.es |
 | Javier Monte Guillem | uo283951@uniovi.es |
 | Pelayo Palacios Suarez | uo274408@uniovi.es |
