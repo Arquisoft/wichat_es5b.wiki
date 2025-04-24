@@ -28,7 +28,7 @@
 * Añadir enlace a la API en el menú -> Alberto
 * Ajustar los e2e -> Pelayo y Javier
 * Arreglar los problemas de los tests por la internacionalización -> Javier
-* Informe de pruebas -> Alberto
+* Añadir un apartado para el informe de pruebas en la documentación -> Alberto
 * Ajustar el tamaño de los elementos de la interfaz -> Pablo
 * Arreglar el problema al generar las pistas para las preguntas de las series -> Pablo 
 * Arreglar el formato de la fecha en el historial -> Alberto
